@@ -45,3 +45,14 @@ The detailed statistical analysis and visualizations provide insights into the a
 
 ## Accessing the Code
 To explore the project code and detailed analysis, you can access the Jupyter notebooks in this repository. Each file includes inline comments explaining the workflow, calculations, and visualizations.
+
+# How to Use
+## Clone this repository to your local machine:
+
+git clone <repository-link>
+
+## Install the necessary Python packages listed in requirements.txt using:
+
+pip install -r requirements.txt
+
+## Open the Jupyter notebooks to explore the analysis in detail.
